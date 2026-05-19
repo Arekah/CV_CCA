@@ -40,7 +40,7 @@ project_folder/
    - density_graph.png     (crowd density over time graph)
    - edge_samples.png      (Canny and Sobel edge detection samples)
 
-## Configuration (top of surveillance.py)
+## Configuration 
 
 | Parameter         | Default             | Description                          |
 |-------------------|---------------------|--------------------------------------|
