@@ -1,6 +1,7 @@
 # CV_CCA
 # Smart Surveillance & Crowd Analytics System
-**Complex Computing Activity | Computer Vision**
+
+**Complex Computing Activity | Computer Vision**  
 **Roll Numbers: 23-AI-21, 23-AI-45, 23-AI-47**
 
 ## What This Project Does
@@ -19,7 +20,7 @@ pip install matplotlib
 
 ## Project Folder Structure
 
-project_folder/
+```project_folder/
 ├── surveillance.py        ← main source code
 ├── crowd_video2.mp4       ← input video
 ├── yolov8n.pt             ← downloaded automatically on first run
@@ -27,6 +28,7 @@ project_folder/
 ├── density_graph.png      ← generated after running
 ├── edge_samples.png       ← generated after running
 └── README.md              ← this file
+```
 
 ## How to Run
 
